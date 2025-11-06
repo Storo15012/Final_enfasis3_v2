@@ -144,11 +144,11 @@ app.layout = dbc.Container([
 
     dbc.Row([
         dbc.Col([
-            html.H5("Nube de palabras (lemmas, sin stopwords)"),
+            html.H5("Nube de palabras"),
             html.Div(id="wordcloud-div"),
         ], md=6),
         dbc.Col([
-            html.H5("Top-10 palabras más frecuentes (lemmatizadas)"),
+            html.H5("Top-10 palabras más frecuentes"),
             dcc.Graph(id="bar-top10")
         ], md=6),
     ]),
