@@ -111,7 +111,7 @@ app.title = "Análisis de Opiniones"
 
 # Almacenamiento de datos en cliente
 app.layout = dbc.Container([
-    html.H2("Análisis de Opiniones – PLN + Sentimientos", className="mt-3 text-primary"),
+    html.H2("📚 Procesamiento y Clasificación de Opiniones", className="mt-3 text-primary"),
     html.P("Sube un CSV con una columna de opiniones (p. ej., 'opinion', 'comentario', 'review').", className="mb-2"),
 
     dbc.Row([
@@ -135,7 +135,7 @@ app.layout = dbc.Container([
             dcc.Store(id="store-display"),  # control de estado
         ], md=6),
         dbc.Col([
-            html.Label("Campo de texto rápido (clasificar sentimiento):"),
+            html.Label("💬🧠 Panel de Procesamiento Lingüístico):"),
             dcc.Textarea(id="new-text", style={"width":"100%","height":"90px"}, placeholder="Escribe un comentario..."),
             dbc.Button("Clasificar", id="btn-classify", color="primary", className="mt-2"),
             html.Div(id="new-text-output", className="mt-2"),
@@ -144,18 +144,18 @@ app.layout = dbc.Container([
 
     dbc.Row([
         dbc.Col([
-            html.H5("Nube de palabras"),
+            html.H5("🌐☁️ Nube de palabras"),
             html.Div(id="wordcloud-div"),
         ], md=6),
         dbc.Col([
-            html.H5("Top-10 palabras más frecuentes"),
+            html.H5("🧩📚 Top-10 palabras más frecuentes"),
             dcc.Graph(id="bar-top10")
         ], md=6),
     ]),
 
     dbc.Row([
         dbc.Col([
-            html.H5("Gráfico adicional: longitud de opiniones (caracteres)"),
+            html.H5("⚡🗣️ Gráfico adicional: longitud de opiniones (caracteres)"),
             dcc.Graph(id="hist-length")
         ], md=6),
         dbc.Col([
